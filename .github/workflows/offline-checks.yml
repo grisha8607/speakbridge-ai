@@ -1,0 +1,11 @@
+name: Offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install PySide6-Essentials numpy && QT_QPA_PLATFORM=offscreen python3 test_local.py
