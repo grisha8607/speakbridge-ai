@@ -26,3 +26,8 @@ Speech recognition runs locally with faster-whisper on CPU. The PySide6 interfac
 The text workflow has been tested on Windows. Live call transcription still needs validation. Long utterances are split after about 18 seconds. Under load, queued audio can be dropped. Check suggestions carefully as the model may invent details.
 
 Run `python test_local.py` in the activated environment for a synthetic audio and interface smoke test. It uses a simulated model response.
+
+---
+
+**Grigor Apinyan** · Available for remote work and freelance projects  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
